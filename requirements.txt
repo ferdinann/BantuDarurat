@@ -1,0 +1,16 @@
+# Core Dependencies
+gradio==4.44.0
+tensorflow==2.15.0
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+
+# NLP Dependencies
+nltk==3.8.1
+
+# Utilities
+requests==2.31.0
+deep-translator==1.11.4
+
+# Optional (for better performance)
+protobuf==3.20.3
